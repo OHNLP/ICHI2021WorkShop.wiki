@@ -1,9 +1,8 @@
-# ----------------------------------------------------------
 # Call for Workshop Proposals
-# Ninth IEEE International Conference on Healthcare Informatics 
-# August 9-12, 2021. Victoria, British Columbia, Canada
-# Submission deadline: Jan 11th, 2021
-# ----------------------------------------------------------
+###  [Ninth IEEE International Conference on Healthcare Informatics](ichi2021.institute4hi.org)
+###  August 9-12, 2021. Victoria, British Columbia, Canada
+###  **Submission deadline:** Jan 11th, 2021
+
 
 Following the success of workshops at the past IEEE International Conference of Healthcare Informatics (ICHI), we cordially invite you to submit your workshop proposal to ICHI 2021 to be organized in Victoria, British Columbia, August 9-12, 2021. 
 
